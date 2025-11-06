@@ -11,9 +11,10 @@ export class ContentComponent extends HTMLElement {
 
     #render(shadow) {
         shadow.innerHTML += `
-        <footer>
-        <p>2025 MicroFrontends. Derechos reservados ITSON</p>
-        </footer>
+        <section>
+        <h2>MicroFrontend Content</h2>
+        <p>Este es el contenido de mi MicroFrontend</p>
+        </section>
         `
     }
 

@@ -11,10 +11,9 @@ export class FooterComponent extends HTMLElement {
 
     #render(shadow) {
         shadow.innerHTML += `
-        <section>
-        <h2>MicroFrontend Content</h2>
-        <p>Este es el contenido de mi MicroFrontend</p>
-        </section>
+        <footer>
+        <p>2025 MicroFrontends. Derechos reservados ITSON</p>
+        </footer>
         `
     }
 
